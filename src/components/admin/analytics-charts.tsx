@@ -1,6 +1,7 @@
+
 'use client';
 
-import { BarChart, CartesianGrid, XAxis, YAxis, Line, LineChart, Tooltip } from 'recharts';
+import { BarChart, CartesianGrid, XAxis, YAxis, Line, LineChart, Tooltip, Bar } from 'recharts';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '../ui/card';
 import { ChartContainer, ChartTooltipContent } from '@/components/ui/chart';
 import { useEffect, useState } from 'react';
