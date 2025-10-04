@@ -23,7 +23,7 @@ const navLinks = [
 ];
 
 export default function Header() {
-  const { cartCount, isCartOpen, setIsCartOpen } = useCart();
+  const { cartCount, isCartOpen, setIsCartOpen, isCartInitialized } = useCart();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const pathname = usePathname();
 
@@ -54,7 +54,7 @@ export default function Header() {
               className="relative rounded-full hover:bg-primary/20"
             >
               <ShoppingCart className="h-6 w-6 text-primary" />
-              {cartCount > 0 && (
+              {isCartInitialized && cartCount > 0 && (
                 <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-accent text-xs font-bold text-white neon-glow-accent">
                   {cartCount}
                 </span>

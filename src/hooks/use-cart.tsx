@@ -28,6 +28,7 @@ interface CartContextType {
   totalPrice: number;
   isCartOpen: boolean;
   setIsCartOpen: (isOpen: boolean) => void;
+  isCartInitialized: boolean;
 }
 
 const CartContext = createContext<CartContextType | undefined>(undefined);
@@ -43,7 +44,7 @@ export const useCart = () => {
 export const CartProvider = ({ children }: { children: React.ReactNode }) => {
   const [cartItems, setCartItems] = useState<CartItem[]>([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
-  const [isInitialized, setIsInitialized] = useState(false);
+  const [isCartInitialized, setIsCartInitialized] = useState(false);
 
   useEffect(() => {
     try {
@@ -54,18 +55,18 @@ export const CartProvider = ({ children }: { children: React.ReactNode }) => {
     } catch (error) {
       console.error('Failed to parse cart from localStorage', error);
     }
-    setIsInitialized(true);
+    setIsCartInitialized(true);
   }, []);
 
   useEffect(() => {
-    if (isInitialized) {
+    if (isCartInitialized) {
       try {
         localStorage.setItem('craft-trap-queen-cart', JSON.stringify(cartItems));
       } catch (error) {
         console.error('Failed to save cart to localStorage', error);
       }
     }
-  }, [cartItems, isInitialized]);
+  }, [cartItems, isCartInitialized]);
 
   const addToCart = useCallback((item: Product, quantity: number, customization?: CartItem['customization']) => {
     setCartItems((prevItems) => {
@@ -118,6 +119,7 @@ export const CartProvider = ({ children }: { children: React.ReactNode }) => {
     totalPrice,
     isCartOpen,
     setIsCartOpen,
+    isCartInitialized
   };
 
   return <CartContext.Provider value={value}>{children}</CartContext.Provider>;
