@@ -12,12 +12,16 @@ const Typewriter = ({ text, speed = 100 }: { text: string; speed?: number }) => 
   useEffect(() => {
     let i = 0;
     const intervalId = setInterval(() => {
-      setDisplayedText(text.substring(0, i + 1));
-      i++;
-      if (i > text.length) {
+      setDisplayedText((prev) => {
+        if (i < text.length) {
+          i++;
+          return text.substring(0, i);
+        }
         clearInterval(intervalId);
-      }
+        return prev;
+      });
     }, speed);
+
     return () => clearInterval(intervalId);
   }, [text, speed]);
 
