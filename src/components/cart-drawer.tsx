@@ -102,7 +102,14 @@ export default function CartDrawer({ isOpen, onOpenChange }: CartDrawerProps) {
                 <span>Subtotal</span>
                 <span className='text-glow'>${totalPrice.toFixed(2)}</span>
                </div>
-              <Button size="lg" className="w-full font-headline text-lg gold-glow hover:shadow-lg hover:shadow-primary/50 transition-shadow">
+              <Button
+                size="lg"
+                className="w-full font-headline text-lg gold-glow hover:shadow-lg hover:shadow-primary/50 transition-shadow"
+                onClick={() => {
+                  onOpenChange(false);
+                  window.location.href = '/checkout';
+                }}
+              >
                 Checkout
               </Button>
               <Button variant="outline" className="w-full" onClick={clearCart}>

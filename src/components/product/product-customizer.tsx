@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import type { Product } from '@/lib/products';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
@@ -12,6 +12,7 @@ import { RadioGroup, RadioGroupItem } from '../ui/radio-group';
 import { useCart } from '@/hooks/use-cart';
 import { useToast } from '@/hooks/use-toast';
 import { cn } from '@/lib/utils';
+import { AnalyticsService } from '@/lib/services/analytics.service';
 
 const colorPalettes = {
   basic: ['#FFFFFF', '#000000', '#D4AF37', '#808080'],
@@ -28,7 +29,15 @@ const ProductCustomizer = ({ product }: { product: Product }) => {
   const [customText, setCustomText] = useState('');
   const [selectedColor, setSelectedColor] = useState(colorPalettes.basic[0]);
 
+  // Track product view
+  useEffect(() => {
+    AnalyticsService.logProductView(product.id, product.name);
+  }, [product.id, product.name]);
+
   const handleAddToCart = () => {
+    // Log add to cart event
+    AnalyticsService.logAddToCart(product.id, product.name, product.price, quantity);
+
     addToCart(product, quantity, { text: customText, color: selectedColor });
     toast({
       title: "Added to Cart",

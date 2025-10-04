@@ -1,8 +1,8 @@
 'use client';
 
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import ProductManager from "./product-manager";
-import AnalyticsCharts from "./analytics-charts";
+import EnhancedProductManager from "./enhanced-product-manager";
+import EnhancedAnalyticsCharts from "./enhanced-analytics-charts";
 import { Button } from "../ui/button";
 import { LogOut } from "lucide-react";
 import Logo from "../ui/logo";
@@ -31,10 +31,10 @@ export default function AdminDashboard({ onLogout }: AdminDashboardProps) {
           <TabsTrigger value="products">Product Management</TabsTrigger>
         </TabsList>
         <TabsContent value="analytics" className="mt-8">
-            <AnalyticsCharts />
+            <EnhancedAnalyticsCharts />
         </TabsContent>
         <TabsContent value="products" className="mt-8">
-            <ProductManager />
+            <EnhancedProductManager />
         </TabsContent>
       </Tabs>
     </div>
