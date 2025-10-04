@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useState, useEffect } from 'react';
@@ -10,7 +11,6 @@ export default function AdminPage() {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
-    // Session-based authentication check
     const sessionAuth = sessionStorage.getItem('craft-trap-queen-auth') === 'true';
     setIsAuthenticated(sessionAuth);
     setIsLoading(false);
