@@ -1,27 +1,9 @@
 'use client';
 
-import { Bar, BarChart, CartesianGrid, XAxis, YAxis, Line, LineChart, ResponsiveContainer, Tooltip } from 'recharts';
+import { BarChart, CartesianGrid, XAxis, YAxis, Line, LineChart, Tooltip } from 'recharts';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '../ui/card';
-import { ChartContainer, ChartTooltip, ChartTooltipContent } from '@/components/ui/chart';
-
-const salesData = [
-  { month: 'Jan', sales: Math.floor(Math.random() * 5000) + 1000 },
-  { month: 'Feb', sales: Math.floor(Math.random() * 5000) + 1000 },
-  { month: 'Mar', sales: Math.floor(Math.random() * 5000) + 1000 },
-  { month: 'Apr', sales: Math.floor(Math.random() * 5000) + 1000 },
-  { month: 'May', sales: Math.floor(Math.random() * 5000) + 1000 },
-  { month: 'Jun', sales: Math.floor(Math.random() * 5000) + 1000 },
-];
-
-const visitorData = [
-    { day: 'Mon', visitors: Math.floor(Math.random() * 1000) + 200 },
-    { day: 'Tue', visitors: Math.floor(Math.random() * 1000) + 200 },
-    { day: 'Wed', visitors: Math.floor(Math.random() * 1000) + 200 },
-    { day: 'Thu', visitors: Math.floor(Math.random() * 1000) + 200 },
-    { day: 'Fri', visitors: Math.floor(Math.random() * 1000) + 200 },
-    { day: 'Sat', visitors: Math.floor(Math.random() * 1000) + 200 },
-    { day: 'Sun', visitors: Math.floor(Math.random() * 1000) + 200 },
-  ];
+import { ChartContainer, ChartTooltipContent } from '@/components/ui/chart';
+import { useEffect, useState } from 'react';
 
 const chartConfig = {
     sales: {
@@ -35,6 +17,29 @@ const chartConfig = {
   };
 
 export default function AnalyticsCharts() {
+  const [salesData, setSalesData] = useState<any[]>([]);
+  const [visitorData, setVisitorData] = useState<any[]>([]);
+
+  useEffect(() => {
+    setSalesData([
+      { month: 'Jan', sales: Math.floor(Math.random() * 5000) + 1000 },
+      { month: 'Feb', sales: Math.floor(Math.random() * 5000) + 1000 },
+      { month: 'Mar', sales: Math.floor(Math.random() * 5000) + 1000 },
+      { month: 'Apr', sales: Math.floor(Math.random() * 5000) + 1000 },
+      { month: 'May', sales: Math.floor(Math.random() * 5000) + 1000 },
+      { month: 'Jun', sales: Math.floor(Math.random() * 5000) + 1000 },
+    ]);
+    setVisitorData([
+        { day: 'Mon', visitors: Math.floor(Math.random() * 1000) + 200 },
+        { day: 'Tue', visitors: Math.floor(Math.random() * 1000) + 200 },
+        { day: 'Wed', visitors: Math.floor(Math.random() * 1000) + 200 },
+        { day: 'Thu', visitors: Math.floor(Math.random() * 1000) + 200 },
+        { day: 'Fri', visitors: Math.floor(Math.random() * 1000) + 200 },
+        { day: 'Sat', visitors: Math.floor(Math.random() * 1000) + 200 },
+        { day: 'Sun', visitors: Math.floor(Math.random() * 1000) + 200 },
+      ]);
+  }, []);
+
   return (
     <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
       <Card className="glassmorphism">
