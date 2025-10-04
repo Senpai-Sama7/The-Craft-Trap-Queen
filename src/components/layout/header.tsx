@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { Menu, ShoppingCart, X } from 'lucide-react';
-import { useCart } from '@/hooks/use-cart.tsx';
+import { useCart } from '@/hooks/use-cart';
 import { Button } from '@/components/ui/button';
 import {
   Sheet,
