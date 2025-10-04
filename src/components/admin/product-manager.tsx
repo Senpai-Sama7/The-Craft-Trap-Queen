@@ -10,7 +10,7 @@ export default function ProductManager() {
   return (
     <Card className="glassmorphism">
         <CardHeader>
-            <CardTitle className="font-headline text-glow-primary">Product Database</CardTitle>
+            <CardTitle className="font-headline text-glow">Product Database</CardTitle>
             <CardDescription>Manage your product catalog.</CardDescription>
         </CardHeader>
       <CardContent>

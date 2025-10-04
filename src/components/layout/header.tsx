@@ -18,7 +18,7 @@ import { cn } from '@/lib/utils';
 
 const navLinks = [
   { href: '/', label: 'Home' },
-  { href: '/#products', label: 'Products' },
+  { href: '/#products', label: 'Shop' },
   { href: '/admin-craft-trap', label: 'Admin' },
 ];
 
@@ -39,7 +39,7 @@ export default function Header() {
                 href={link.href}
                 className={cn(
                   'font-headline text-sm tracking-wider transition-colors hover:text-primary',
-                   (pathname === link.href || (link.href === '/#products' && pathname.startsWith('/product'))) ? 'text-primary text-glow-primary' : 'text-foreground'
+                   (pathname === link.href || (link.href === '/#products' && pathname.startsWith('/product'))) ? 'text-primary text-glow' : 'text-foreground'
                 )}
               >
                 {link.label}
@@ -55,7 +55,7 @@ export default function Header() {
             >
               <ShoppingCart className="h-6 w-6 text-primary" />
               {isCartInitialized && cartCount > 0 && (
-                <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-accent text-xs font-bold text-white neon-glow-accent">
+                <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-accent text-xs font-bold text-accent-foreground gold-glow">
                   {cartCount}
                 </span>
               )}

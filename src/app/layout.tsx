@@ -1,5 +1,5 @@
 import type {Metadata} from 'next';
-import {Playfair_Display, Poppins, Source_Code_Pro, Orbitron} from 'next/font/google';
+import { Montserrat, Lato } from 'next/font/google';
 import './globals.css';
 import {cn} from '@/lib/utils';
 import {Toaster} from '@/components/ui/toaster';
@@ -7,30 +7,20 @@ import {CartProvider} from '@/components/cart-provider';
 import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
 
-const fontHeadline = Playfair_Display({
+const fontHeadline = Montserrat({
   subsets: ['latin'],
   variable: '--font-headline',
 });
 
-const fontBody = Poppins({
+const fontBody = Lato({
   subsets: ['latin'],
-  weight: ['400', '500', '700'],
+  weight: ['400', '700'],
   variable: '--font-body',
 });
 
-const fontCode = Source_Code_Pro({
-  subsets: ['latin'],
-  variable: '--font-code',
-});
-
-const fontOrbitron = Orbitron({
-  subsets: ['latin'],
-  variable: '--font-orbitron',
-});
-
 export const metadata: Metadata = {
-  title: 'Craft Trap Queen: Cyberpunk Edition',
-  description: 'A modern, cinematic cyberpunk e-commerce platform.',
+  title: 'Craft Trap Queen',
+  description: 'High-end urban apparel and accessories.',
 };
 
 export default function RootLayout({
@@ -46,9 +36,7 @@ export default function RootLayout({
         className={cn(
           'min-h-screen bg-background font-body antialiased relative',
           fontHeadline.variable,
-          fontBody.variable,
-          fontCode.variable,
-          fontOrbitron.variable
+          fontBody.variable
         )}
       >
         <CartProvider>

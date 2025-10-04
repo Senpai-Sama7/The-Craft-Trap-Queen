@@ -8,58 +8,58 @@ body {
 
 @layer base {
   :root {
-    --background: 270 20% 10%;
-    --foreground: 270 10% 90%;
-    --card: 270 18% 14%;
-    --card-foreground: 270 10% 90%;
-    --popover: 270 18% 14%;
-    --popover-foreground: 270 10% 90%;
-    --primary: 300 100% 70%;
-    --primary-foreground: 270 20% 10%;
-    --secondary: 270 18% 14%;
-    --secondary-foreground: 270 10% 90%;
-    --muted: 270 18% 14%;
-    --muted-foreground: 270 10% 60%;
-    --accent: 270 100% 80%;
-    --accent-foreground: 270 20% 10%;
-    --destructive: 0 100% 50%;
-    --destructive-foreground: 270 10% 90%;
-    --border: 270 15% 40%;
-    --input: 270 15% 40%;
-    --ring: 300 100% 70%;
+    --background: 20 20% 98%;
+    --foreground: 20 5% 15%;
+    --card: 20 10% 92%;
+    --card-foreground: 20 5% 15%;
+    --popover: 20 10% 92%;
+    --popover-foreground: 20 5% 15%;
+    --primary: 45 90% 55%;
+    --primary-foreground: 20 5% 15%;
+    --secondary: 20 10% 92%;
+    --secondary-foreground: 20 5% 15%;
+    --muted: 20 10% 85%;
+    --muted-foreground: 20 5% 45%;
+    --accent: 20 15% 88%;
+    --accent-foreground: 20 5% 10%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 20 20% 98%;
+    --border: 20 10% 80%;
+    --input: 20 10% 80%;
+    --ring: 45 90% 55%;
     --radius: 0.75rem;
-    --chart-1: 300 100% 70%;
-    --chart-2: 270 100% 80%;
-    --chart-3: 111 100% 54%;
-    --chart-4: 43 74% 66%;
-    --chart-5: 27 87% 67%;
+    --chart-1: 45 90% 55%;
+    --chart-2: 200 90% 55%;
+    --chart-3: 140 80% 50%;
+    --chart-4: 280 80% 60%;
+    --chart-5: 0 80% 65%;
   }
 
   .dark {
-    --background: 270 20% 10%;
-    --foreground: 270 10% 90%;
-    --card: 270 18% 14%;
-    --card-foreground: 270 10% 90%;
-    --popover: 270 18% 14%;
-    --popover-foreground: 270 10% 90%;
-    --primary: 300 100% 70%;
-    --primary-foreground: 270 20% 10%;
-    --secondary: 270 18% 14%;
-    --secondary-foreground: 270 10% 90%;
-    --muted: 270 18% 14%;
-    --muted-foreground: 270 10% 60%;
-    --accent: 270 100% 80%;
-    --accent-foreground: 270 20% 10%;
-    --destructive: 0 100% 50%;
-    --destructive-foreground: 270 10% 90%;
-    --border: 270 15% 40%;
-    --input: 270 15% 40%;
-    --ring: 300 100% 70%;
-    --chart-1: 300 100% 70%;
-    --chart-2: 270 100% 80%;
-    --chart-3: 111 100% 54%;
-    --chart-4: 43 74% 66%;
-    --chart-5: 27 87% 67%;
+    --background: 20 5% 15%;
+    --foreground: 20 20% 98%;
+    --card: 20 5% 20%;
+    --card-foreground: 20 20% 98%;
+    --popover: 20 5% 20%;
+    --popover-foreground: 20 20% 98%;
+    --primary: 45 90% 55%;
+    --primary-foreground: 20 5% 10%;
+    --secondary: 20 5% 25%;
+    --secondary-foreground: 20 20% 98%;
+    --muted: 20 5% 30%;
+    --muted-foreground: 20 20% 70%;
+    --accent: 20 5% 35%;
+    --accent-foreground: 20 20% 98%;
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 20 20% 98%;
+    --border: 20 5% 35%;
+    --input: 20 5% 35%;
+    --ring: 45 90% 55%;
+    --chart-1: 45 90% 55%;
+    --chart-2: 200 90% 55%;
+    --chart-3: 140 80% 50%;
+    --chart-4: 280 80% 60%;
+    --chart-5: 0 80% 65%;
   }
 }
 
@@ -77,64 +77,12 @@ body {
     @apply bg-card/60 backdrop-blur-sm border border-primary/20;
   }
 
-  .neon-glow-primary {
-    @apply shadow-[0_0_5px_theme(colors.primary),0_0_20px_theme(colors.primary.DEFAULT)/50];
+  .gold-glow {
+    @apply shadow-[0_0_10px_theme(colors.primary),0_0_30px_theme(colors.primary.DEFAULT)/50];
+  }
+  
+  .text-glow {
+    @apply text-primary drop-shadow-[0_0_5px_theme(colors.primary)];
   }
 
-  .neon-glow-accent {
-    @apply shadow-[0_0_5px_theme(colors.accent),0_0_20px_theme(colors.accent.DEFAULT)/50];
-  }
-
-  .text-glow-primary {
-    @apply text-primary drop-shadow-[0_0_4px_theme(colors.primary)];
-  }
-
-  .text-glow-accent {
-    @apply text-accent drop-shadow-[0_0_4px_theme(colors.accent)];
-  }
-}
-
-@layer utilities {
-  .scan-lines::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-image: linear-gradient(
-      rgba(18, 16, 16, 0) 50%,
-      rgba(0, 0, 0, 0.25) 50%
-    ),
-    linear-gradient(
-      90deg,
-      rgba(255, 0, 0, 0.06),
-      rgba(0, 255, 0, 0.02),
-      rgba(0, 0, 255, 0.06)
-    );
-    background-size: 100% 2px, 3px 100%;
-    z-index: 2;
-    pointer-events: none;
-    animation: scan 7.5s linear infinite;
-  }
-
-  @keyframes scan {
-    0% {
-      background-position: 0% 0%;
-    }
-    100% {
-      background-position: 0% 100%;
-    }
-  }
-
-  .typewriter-cursor::after {
-    content: '|';
-    animation: blink 1s step-start infinite;
-  }
-
-  @keyframes blink {
-    50% {
-      opacity: 0;
-    }
-  }
 }

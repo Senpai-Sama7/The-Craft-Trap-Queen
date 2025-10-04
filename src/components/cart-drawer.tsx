@@ -34,7 +34,7 @@ export default function CartDrawer({ isOpen, onOpenChange }: CartDrawerProps) {
     <Sheet open={isOpen} onOpenChange={onOpenChange}>
       <SheetContent className="w-[400px] sm:w-[540px] bg-background/90 backdrop-blur-md border-primary/20 flex flex-col">
         <SheetHeader>
-          <SheetTitle className="font-headline text-2xl text-glow-primary">
+          <SheetTitle className="font-headline text-2xl text-glow">
             Your Cart
           </SheetTitle>
         </SheetHeader>
@@ -100,9 +100,9 @@ export default function CartDrawer({ isOpen, onOpenChange }: CartDrawerProps) {
             <SheetFooter className="mt-auto flex-col gap-4">
                <div className="flex justify-between items-center font-headline text-xl">
                 <span>Subtotal</span>
-                <span className='text-glow-primary'>${totalPrice.toFixed(2)}</span>
+                <span className='text-glow'>${totalPrice.toFixed(2)}</span>
                </div>
-              <Button size="lg" className="w-full font-headline text-lg neon-glow-primary hover:shadow-lg hover:shadow-primary/50 transition-shadow">
+              <Button size="lg" className="w-full font-headline text-lg gold-glow hover:shadow-lg hover:shadow-primary/50 transition-shadow">
                 Checkout
               </Button>
               <Button variant="outline" className="w-full" onClick={clearCart}>
@@ -113,7 +113,7 @@ export default function CartDrawer({ isOpen, onOpenChange }: CartDrawerProps) {
         ) : (
           <div className="flex-grow flex flex-col items-center justify-center text-center">
             <h3 className="font-headline text-2xl text-muted-foreground">Your cart is empty.</h3>
-            <p className="text-muted-foreground mt-2">Time to load up on some cyber-gear.</p>
+            <p className="text-muted-foreground mt-2">Time to find your next favorite piece.</p>
             <SheetClose asChild>
                 <Button variant="link" className="mt-4 text-primary">Continue Shopping</Button>
             </SheetClose>

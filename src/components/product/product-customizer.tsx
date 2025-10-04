@@ -12,17 +12,11 @@ import { RadioGroup, RadioGroupItem } from '../ui/radio-group';
 import { useCart } from '@/hooks/use-cart.tsx';
 import { useToast } from '@/hooks/use-toast';
 import { cn } from '@/lib/utils';
-import { Orbitron } from 'next/font/google';
-
-const fontOrbitron = Orbitron({
-  subsets: ['latin'],
-  variable: '--font-orbitron',
-});
 
 const colorPalettes = {
-  basic: ['#FFFFFF', '#000000', '#FF0000', '#0000FF'],
-  neon: ['#00FFFF', '#FF0080', '#39FF14', '#FDFD96'],
-  metallic: ['#C0C0C0', '#FFD700', '#E5E4E2', '#B76E79'],
+  basic: ['#FFFFFF', '#000000', '#D4AF37', '#808080'],
+  vibrant: ['#FF6B6B', '#4ECDC4', '#45B7D1', '#FED766'],
+  earth: ['#A87C7C', '#8C7853', '#708238', '#6B4226'],
 };
 
 const ProductCustomizer = ({ product }: { product: Product }) => {
@@ -32,7 +26,7 @@ const ProductCustomizer = ({ product }: { product: Product }) => {
 
   const [quantity, setQuantity] = useState(1);
   const [customText, setCustomText] = useState('');
-  const [selectedColor, setSelectedColor] = useState(colorPalettes.neon[0]);
+  const [selectedColor, setSelectedColor] = useState(colorPalettes.basic[0]);
 
   const handleAddToCart = () => {
     addToCart(product, quantity, { text: customText, color: selectedColor });
@@ -58,8 +52,7 @@ const ProductCustomizer = ({ product }: { product: Product }) => {
           {product.customizationOptions.text && customText && (
             <div
               className={cn(
-                "absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 p-2 pointer-events-none text-4xl font-bold text-center break-words",
-                fontOrbitron.className
+                "absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 p-2 pointer-events-none text-4xl font-bold text-center break-words font-headline"
               )}
               style={{ color: selectedColor, textShadow: `0 0 8px ${selectedColor}` }}
             >
@@ -71,7 +64,7 @@ const ProductCustomizer = ({ product }: { product: Product }) => {
 
       <div className="flex flex-col gap-6">
         <div>
-          <h1 className="font-headline text-4xl lg:text-5xl text-glow-primary">{product.name}</h1>
+          <h1 className="font-headline text-4xl lg:text-5xl text-glow">{product.name}</h1>
           <p className="text-muted-foreground mt-2">{product.description}</p>
           <p className="font-headline text-3xl text-primary mt-4">${product.price.toFixed(2)}</p>
         </div>
@@ -83,7 +76,7 @@ const ProductCustomizer = ({ product }: { product: Product }) => {
                 <Label htmlFor="custom-text" className="font-headline text-lg">Custom Text</Label>
                 <Input
                   id="custom-text"
-                  placeholder="Your Tag..."
+                  placeholder="Add your text..."
                   value={customText}
                   onChange={(e) => setCustomText(e.target.value)}
                   maxLength={15}
@@ -104,7 +97,7 @@ const ProductCustomizer = ({ product }: { product: Product }) => {
                        {colorPalettes[paletteName].map((color) => (
                          <Label key={`label-${color}`} htmlFor={color} className={cn(
                           "h-8 w-8 rounded-full border-2 cursor-pointer",
-                          selectedColor === color ? "border-primary neon-glow-primary" : "border-transparent"
+                          selectedColor === color ? "border-primary gold-glow" : "border-transparent"
                          )} style={{ backgroundColor: color }} />
                        ))}
                     </RadioGroup>
@@ -127,7 +120,7 @@ const ProductCustomizer = ({ product }: { product: Product }) => {
           </CardContent>
         </Card>
 
-        <Button onClick={handleAddToCart} size="lg" className="w-full font-headline text-lg tracking-widest neon-glow-primary hover:shadow-lg hover:shadow-primary/50 transition-shadow">
+        <Button onClick={handleAddToCart} size="lg" className="w-full font-headline text-lg tracking-widest gold-glow hover:shadow-lg hover:shadow-primary/50 transition-shadow">
           Add to Cart
         </Button>
       </div>

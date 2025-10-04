@@ -13,7 +13,7 @@ const chartConfig = {
     },
     visitors: {
         label: 'Visitors',
-        color: 'hsl(var(--accent))',
+        color: 'hsl(var(--chart-2))',
     }
   };
 
@@ -45,7 +45,7 @@ export default function AnalyticsCharts() {
     <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
       <Card className="glassmorphism">
         <CardHeader>
-          <CardTitle className='font-headline text-glow-primary'>Monthly Sales</CardTitle>
+          <CardTitle className='font-headline text-glow'>Monthly Sales</CardTitle>
           <CardDescription>Mock sales data for the last 6 months.</CardDescription>
         </CardHeader>
         <CardContent>
@@ -71,7 +71,7 @@ export default function AnalyticsCharts() {
       </Card>
       <Card className="glassmorphism">
         <CardHeader>
-          <CardTitle className='font-headline text-glow-accent'>Weekly Visitors</CardTitle>
+          <CardTitle className='font-headline text-glow'>Weekly Visitors</CardTitle>
           <CardDescription>Mock visitor data for the last week.</CardDescription>
         </CardHeader>
         <CardContent>
@@ -81,7 +81,7 @@ export default function AnalyticsCharts() {
               <XAxis dataKey="day" tickLine={false} axisLine={false} stroke="hsl(var(--foreground))" />
               <YAxis tickLine={false} axisLine={false} stroke="hsl(var(--foreground))" />
               <Tooltip 
-                cursor={{ stroke: 'hsl(var(--accent))', strokeWidth: 1, strokeDasharray: '3 3' }}
+                cursor={{ stroke: 'hsl(var(--chart-2))', strokeWidth: 1, strokeDasharray: '3 3' }}
                 content={<ChartTooltipContent />} 
                 wrapperStyle={{ outline: 'none' }}
                 contentStyle={{
@@ -90,7 +90,7 @@ export default function AnalyticsCharts() {
                     borderRadius: 'var(--radius)',
                 }}
               />
-              <Line type="monotone" dataKey="visitors" stroke="hsl(var(--accent))" strokeWidth={2} dot={{ fill: 'hsl(var(--accent))', r: 4 }} activeDot={{ r: 8, style: { stroke: 'hsl(var(--accent))' } }} />
+              <Line type="monotone" dataKey="visitors" stroke="hsl(var(--chart-2))" strokeWidth={2} dot={{ fill: 'hsl(var(--chart-2))', r: 4 }} activeDot={{ r: 8, style: { stroke: 'hsl(var(--chart-2))' } }} />
             </LineChart>
           </ChartContainer>
         </CardContent>

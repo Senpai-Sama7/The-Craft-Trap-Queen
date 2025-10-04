@@ -40,7 +40,7 @@ export default function AdminLogin({ onLoginSuccess }: AdminLoginProps) {
        <div className="absolute inset-0 bg-background/70 backdrop-blur-sm" />
       <Card className="w-full max-w-sm z-10 glassmorphism">
         <CardHeader className="text-center">
-          <CardTitle className="font-headline text-3xl text-glow-primary">Admin Access</CardTitle>
+          <CardTitle className="font-headline text-3xl text-glow">Admin Access</CardTitle>
           <CardDescription>System Authentication Required</CardDescription>
         </CardHeader>
         <CardContent>
@@ -50,9 +50,9 @@ export default function AdminLogin({ onLoginSuccess }: AdminLoginProps) {
               placeholder="Enter Passkey..."
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="bg-background/80 text-center font-code"
+              className="bg-background/80 text-center"
             />
-            <Button type="submit" className="w-full font-headline tracking-widest neon-glow-primary">
+            <Button type="submit" className="w-full font-headline tracking-widest gold-glow">
               Authenticate
             </Button>
             {error && <p className="text-destructive text-sm text-center mt-2">{error}</p>}

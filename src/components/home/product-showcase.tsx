@@ -48,18 +48,18 @@ const ProductShowcase = () => {
 
   return (
     <section id="products" className="w-full container mx-auto py-16 md:py-24 px-4 md:px-6">
-      <h2 className="font-headline text-3xl md:text-5xl text-center text-glow-primary mb-4">
-        The Arsenal
+      <h2 className="font-headline text-3xl md:text-5xl text-center text-glow mb-4">
+        The Collection
       </h2>
       <p className="text-center text-muted-foreground max-w-2xl mx-auto mb-12">
-        Browse our collection of high-tech gear, ready for your personal touch.
+        Curated pieces that define your style. Explore the latest in urban fashion.
       </p>
 
       <div className="flex flex-wrap justify-center gap-2 mb-12">
         <Button
           variant={selectedCategory === 'All' ? 'default' : 'outline'}
           onClick={() => setSelectedCategory('All')}
-          className={cn('rounded-full', selectedCategory === 'All' && 'neon-glow-primary')}
+          className={cn('rounded-full', selectedCategory === 'All' && 'gold-glow')}
         >
           All
         </Button>
@@ -68,7 +68,7 @@ const ProductShowcase = () => {
             key={category}
             variant={selectedCategory === category ? 'default' : 'outline'}
             onClick={() => setSelectedCategory(category)}
-            className={cn('rounded-full', selectedCategory === category && 'neon-glow-primary')}
+            className={cn('rounded-full', selectedCategory === category && 'gold-glow')}
           >
             {category}
           </Button>
