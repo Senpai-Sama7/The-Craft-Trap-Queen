@@ -1,5 +1,5 @@
 import type {Metadata} from 'next';
-import {Playfair_Display, Poppins, Source_Code_Pro} from 'next/font/google';
+import {Playfair_Display, Poppins, Source_Code_Pro, Orbitron} from 'next/font/google';
 import './globals.css';
 import {cn} from '@/lib/utils';
 import {Toaster} from '@/components/ui/toaster';
@@ -23,6 +23,11 @@ const fontCode = Source_Code_Pro({
   variable: '--font-code',
 });
 
+const fontOrbitron = Orbitron({
+  subsets: ['latin'],
+  variable: '--font-orbitron',
+});
+
 export const metadata: Metadata = {
   title: 'Craft Trap Queen: Cyberpunk Edition',
   description: 'A modern, cinematic cyberpunk e-commerce platform.',
@@ -42,7 +47,8 @@ export default function RootLayout({
           'min-h-screen bg-background font-body antialiased relative',
           fontHeadline.variable,
           fontBody.variable,
-          fontCode.variable
+          fontCode.variable,
+          fontOrbitron.variable
         )}
       >
         <CartProvider>

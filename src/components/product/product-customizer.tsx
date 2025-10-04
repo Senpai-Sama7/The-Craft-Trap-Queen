@@ -9,14 +9,14 @@ import { Button } from '../ui/button';
 import { Input } from '../ui/input';
 import { Label } from '../ui/label';
 import { RadioGroup, RadioGroupItem } from '../ui/radio-group';
-import { useCart } from '@/hooks/use-cart';
+import { useCart } from '@/hooks/use-cart.tsx';
 import { useToast } from '@/hooks/use-toast';
 import { cn } from '@/lib/utils';
 import { Orbitron } from 'next/font/google';
 
-const fontHeadline = Orbitron({
+const fontOrbitron = Orbitron({
   subsets: ['latin'],
-  variable: '--font-headline',
+  variable: '--font-orbitron',
 });
 
 const colorPalettes = {
@@ -58,8 +58,8 @@ const ProductCustomizer = ({ product }: { product: Product }) => {
           {product.customizationOptions.text && customText && (
             <div
               className={cn(
-                "absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 p-2 pointer-events-none font-headline text-4xl font-bold text-center break-words",
-                fontHeadline.variable
+                "absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 p-2 pointer-events-none text-4xl font-bold text-center break-words",
+                fontOrbitron.className
               )}
               style={{ color: selectedColor, textShadow: `0 0 8px ${selectedColor}` }}
             >
