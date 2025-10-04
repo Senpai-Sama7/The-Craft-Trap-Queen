@@ -1,3 +1,139 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "imageUrl": "https://images.unsplash.com/photo-1596650990361-213a3c0840ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjeWJlcnB1bmslMjBjaXR5c2NhcGV8ZW58MHx8fHwxNzU5NTU1NTIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk cityscape"
+    },
+    {
+      "id": "hero-2",
+      "imageUrl": "https://images.unsplash.com/photo-1686397139979-aecda47b0321?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxuZW9uJTIwYWxsZXl8ZW58MHx8fHwxNzU5NTc2NTQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neon alley"
+    },
+    {
+      "id": "hero-3",
+      "imageUrl": "https://images.unsplash.com/photo-1649813762546-f91b4a9b6f74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmdXR1cmlzdGljJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzU5NTkwMzE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic interior"
+    },
+    {
+      "id": "t-shirt-1",
+      "imageUrl": "https://images.unsplash.com/photo-1660390896592-25f1d3f0638c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjeWJlcnB1bmslMjB0LXNoaXJ0fGVufDB8fHx8MTc1OTYxODIzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk t-shirt"
+    },
+    {
+      "id": "hoodie-1",
+      "imageUrl": "https://images.unsplash.com/photo-1585900464046-f713a61424dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y3liZXJwdW5rJTIwaG9vZGllfGVufDB8fHx8MTc1OTYxODIzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk hoodie"
+    },
+    {
+      "id": "tank-top-1",
+      "imageUrl": "https://images.unsplash.com/photo-1719421978016-a03df5640e1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjeWJlcnB1bmslMjB0YW5rLXRvcHxlbnwwfHx8fDE3NTk2MTgyMzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk tank-top"
+    },
+    {
+      "id": "mug-1",
+      "imageUrl": "https://images.unsplash.com/photo-1718459360549-5b76f8a8e569?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjeWJlcnB1bmslMjBtdWd8ZW58MHx8fHwxNzU5NjE4MjM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk mug"
+    },
+    {
+      "id": "water-bottle-1",
+      "imageUrl": "https://images.unsplash.com/photo-1730266705679-34305d85d448?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjeWJlcnB1bmslMjB3YXRlci1ib3R0bGV8ZW58MHx8fHwxNzU5NjE4MjM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk water-bottle"
+    },
+    {
+      "id": "tumbler-1",
+      "imageUrl": "https://images.unsplash.com/photo-1622025118781-d75bd3d8bc1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjeWJlcnB1bmslMjB0dW1ibGVyfGVufDB8fHx8MTc1OTYxODIzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk tumbler"
+    },
+    {
+      "id": "phone-case-1",
+      "imageUrl": "https://images.unsplash.com/photo-1640720930833-e6c12967a15d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjeWJlcnB1bmslMjBwaG9uZS1jYXNlfGVufDB8fHx8MTc1OTYxODIzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk phone-case"
+    },
+    {
+      "id": "sticker-1",
+      "imageUrl": "https://images.unsplash.com/photo-1740675270415-5fd96949b6a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjeWJlcnB1bmslMjBzdGlja2VyfGVufDB8fHx8MTc1OTYxODIzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk sticker"
+    },
+    {
+      "id": "yoga-mat-1",
+      "imageUrl": "https://images.unsplash.com/photo-1758599880425-7862af0a4b50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjeWJlcnB1bmslMjB5b2dhLW1hdHxlbnwwfHx8fDE3NTk2MTgyMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk yoga-mat"
+    },
+    {
+      "id": "gym-bag-1",
+      "imageUrl": "https://images.unsplash.com/photo-1663851681021-f951c715a9bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjeWJlcnB1bmslMjBneW0tYmFnfGVufDB8fHx8MTc1OTYxODIzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk gym-bag"
+    },
+    {
+      "id": "mouse-pad-1",
+      "imageUrl": "https://images.unsplash.com/photo-1692726418508-e050bace3d21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjeWJlcnB1bmslMjBtb3VzZS1wYWR8ZW58MHx8fHwxNzU5NjE4MjM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk mouse-pad"
+    },
+    {
+      "id": "admin-bg",
+      "imageUrl": "https://images.unsplash.com/photo-1655036387197-566206c80980?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoYWNrZXIlMjBpbnRlcmZhY2V8ZW58MHx8fHwxNzU5NjE4MjM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hacker interface"
+    },
+    {
+      "id": "category-apparel",
+      "imageUrl": "https://images.unsplash.com/photo-1588541905480-d25dc537fcb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxuZW9uJTIwY2xvdGhlc3xlbnwwfHx8fDE3NTk2MTgyMzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neon clothes"
+    },
+    {
+      "id": "category-drinkware",
+      "imageUrl": "https://images.unsplash.com/photo-1653606804639-285cc9eafc85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmdXR1cmlzdGljJTIwY3Vwc3xlbnwwfHx8fDE3NTk2MTgyMzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic cups"
+    },
+    {
+      "id": "category-accessories",
+      "imageUrl": "https://images.unsplash.com/photo-1675190541016-b6881606e991?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjeWJlcnB1bmslMjBnYWRnZXRzfGVufDB8fHx8MTc1OTYxODIzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk gadgets"
+    },
+    {
+      "id": "category-sporting",
+      "imageUrl": "https://images.unsplash.com/photo-1707733148825-e49aa84d7f43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnbG93aW5nJTIwZXF1aXBtZW50fGVufDB8fHx8MTc1OTYxODIzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "glowing equipment"
+    },
+    {
+      "id": "category-office",
+      "imageUrl": "https://images.unsplash.com/photo-1583402714534-34f5b8835433?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aG9sb2dyYXBoaWMlMjBkZXNrfGVufDB8fHx8MTc1OTYxODIzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "holographic desk"
+    },
+    {
+      "id": "promo-banner-1",
+      "imageUrl": "https://images.unsplash.com/photo-1731514498453-b52c92a1c758?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjeWJlcnB1bmslMjBzYWxlfGVufDB8fHx8MTc1OTYxODIzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk sale"
+    },
+    {
+      "id": "promo-banner-2",
+      "imageUrl": "https://images.unsplash.com/photo-1680797166266-0d28c343d8c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxuZW9uJTIwZGlzY291bnR8ZW58MHx8fHwxNzU5NjE4MjM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neon discount"
+    },
+    {
+      "id": "login-bg",
+      "imageUrl": "https://images.unsplash.com/photo-1629339838177-61607fc44fd1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkaWdpdGFsJTIwcmFpbnxlbnwwfHx8fDE3NTk2MTgyMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital rain"
+    },
+    {
+      "id": "product-bg",
+      "imageUrl": "https://images.unsplash.com/photo-1663895064411-fff0ab8a9797?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0ZWNoJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3NTk1OTEyNzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech background"
+    },
+    {
+      "id": "cart-bg",
+      "imageUrl": "https://images.unsplash.com/photo-1496096265110-f83ad7f96608?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWJzdHJhY3QlMjBkYXRhfGVufDB8fHx8MTc1OTYwNTIwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract data"
+    },
+    {
+      "id": "footer-bg",
+      "imageUrl": "https://images.unsplash.com/photo-1614949194403-9602bdc14a3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXJrJTIwY2lyY3VpdHxlbnwwfHx8fDE3NTk2MTgyMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark circuit"
+    },
+    {
+      "id": "analytics-illustration",
+      "imageUrl": "https://images.unsplash.com/photo-1613357949652-e07714cb4473?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxob2xvZ3JhcGhpYyUyMGNoYXJ0fGVufDB8fHx8MTc1OTYxODIzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "holographic chart"
+    }
+  ]
 }
