@@ -17,7 +17,7 @@ const Typewriter = ({ text, speed = 100 }: { text: string; speed?: number }) => 
   useEffect(() => {
     if (isMounted) {
       let i = 0;
-      setDisplayedText(''); // Reset text when it changes
+      setDisplayedText(''); 
       const intervalId = setInterval(() => {
         setDisplayedText((prev) => {
           if (i < text.length) {
@@ -34,7 +34,7 @@ const Typewriter = ({ text, speed = 100 }: { text: string; speed?: number }) => 
   }, [text, speed, isMounted]);
 
   if (!isMounted) {
-    return null;
+    return <span>{text}</span>;
   }
 
   return <span>{displayedText}</span>;
@@ -66,7 +66,7 @@ const HeroSection = () => {
         </p>
         <div className="mt-8">
           <Link href="/#products">
-            <Button size="lg" className="font-headline text-lg tracking-widest gold-glow hover:shadow-lg hover:shadow-primary/50 transition-shadow">
+            <Button size="lg" className="font-headline text-lg tracking-widest text-glow hover:shadow-lg hover:shadow-primary/50 transition-shadow">
               Shop The Collection
             </Button>
           </Link>
