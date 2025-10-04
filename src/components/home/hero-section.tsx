@@ -8,22 +8,34 @@ import { useEffect, useState } from 'react';
 
 const Typewriter = ({ text, speed = 100 }: { text: string; speed?: number }) => {
   const [displayedText, setDisplayedText] = useState('');
+  const [isMounted, setIsMounted] = useState(false);
 
   useEffect(() => {
-    let i = 0;
-    const intervalId = setInterval(() => {
-      setDisplayedText((prev) => {
-        if (i < text.length) {
-          i++;
-          return text.substring(0, i);
-        }
-        clearInterval(intervalId);
-        return prev;
-      });
-    }, speed);
+    setIsMounted(true);
+  }, []);
 
-    return () => clearInterval(intervalId);
-  }, [text, speed]);
+  useEffect(() => {
+    if (isMounted) {
+      let i = 0;
+      setDisplayedText(''); // Reset text when it changes
+      const intervalId = setInterval(() => {
+        setDisplayedText((prev) => {
+          if (i < text.length) {
+            i++;
+            return text.substring(0, i);
+          }
+          clearInterval(intervalId);
+          return prev;
+        });
+      }, speed);
+
+      return () => clearInterval(intervalId);
+    }
+  }, [text, speed, isMounted]);
+
+  if (!isMounted) {
+    return null;
+  }
 
   return <span>{displayedText}</span>;
 };
