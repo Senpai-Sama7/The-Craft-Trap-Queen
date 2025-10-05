@@ -1,107 +1,59 @@
 'use client';
 
 import { createContext, useContext, useEffect, useState, ReactNode } from 'react';
-import { User as FirebaseUser, onAuthStateChanged } from 'firebase/auth';
-import { auth } from '@/lib/firebase';
-import { User } from '@/lib/types';
+import { User } from 'firebase/auth';
 import { AuthService } from '@/lib/services/auth.service';
+import { Loader2 } from 'lucide-react';
 
 interface AuthContextType {
   user: User | null;
-  firebaseUser: FirebaseUser | null;
   loading: boolean;
-  signIn: (email: string, password: string) => Promise<User>;
-  signUp: (email: string, password: string, displayName?: string) => Promise<User>;
-  signInWithGoogle: () => Promise<User>;
-  signOut: () => Promise<void>;
-  resetPassword: (email: string) => Promise<void>;
-  isAdmin: boolean;
+  login: (email: string, pass: string) => Promise<any>;
+  logout: () => Promise<void>;
 }
 
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
-export function AuthProvider({ children }: { children: ReactNode }) {
+export const AuthProvider = ({ children }: { children: ReactNode }) => {
   const [user, setUser] = useState<User | null>(null);
-  const [firebaseUser, setFirebaseUser] = useState<FirebaseUser | null>(null);
   const [loading, setLoading] = useState(true);
-  const [isAdmin, setIsAdmin] = useState(false);
 
   useEffect(() => {
-    const unsubscribe = onAuthStateChanged(auth, async (firebaseUser) => {
-      setFirebaseUser(firebaseUser);
-
-      if (firebaseUser) {
-        try {
-          const userData = await AuthService.getUserData(firebaseUser.uid);
-          setUser(userData);
-          setIsAdmin(userData?.role === 'admin' || userData?.role === 'super_admin');
-        } catch (error) {
-          console.error('Error fetching user data:', error);
-          setUser(null);
-          setIsAdmin(false);
-        }
-      } else {
-        setUser(null);
-        setIsAdmin(false);
-      }
-
+    const unsubscribe = AuthService.onAuthStateChanged((user) => {
+      setUser(user);
       setLoading(false);
     });
-
     return () => unsubscribe();
   }, []);
 
-  const signIn = async (email: string, password: string) => {
-    const user = await AuthService.signIn(email, password);
-    setUser(user);
-    setIsAdmin(user.role === 'admin' || user.role === 'super_admin');
-    return user;
+  const login = (email: string, pass: string) => {
+    return AuthService.signIn(email, pass);
   };
 
-  const signUp = async (email: string, password: string, displayName?: string) => {
-    const user = await AuthService.signUp(email, password, displayName);
-    setUser(user);
-    setIsAdmin(false);
-    return user;
+  const logout = () => {
+    return AuthService.signOut();
   };
 
-  const signInWithGoogle = async () => {
-    const user = await AuthService.signInWithGoogle();
-    setUser(user);
-    setIsAdmin(user.role === 'admin' || user.role === 'super_admin');
-    return user;
-  };
+  if (loading) {
+    return (
+      <div className="h-screen w-full flex items-center justify-center bg-background">
+        <Loader2 className="h-12 w-12 text-primary animate-spin" />
+        <p className="sr-only">Loading authentication state...</p>
+      </div>
+    );
+  }
 
-  const signOut = async () => {
-    await AuthService.signOut();
-    setUser(null);
-    setFirebaseUser(null);
-    setIsAdmin(false);
-  };
+  return (
+    <AuthContext.Provider value={{ user, loading, login, logout }}>
+      {children}
+    </AuthContext.Provider>
+  );
+};
 
-  const resetPassword = async (email: string) => {
-    await AuthService.resetPassword(email);
-  };
-
-  const value = {
-    user,
-    firebaseUser,
-    loading,
-    signIn,
-    signUp,
-    signInWithGoogle,
-    signOut,
-    resetPassword,
-    isAdmin,
-  };
-
-  return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
-}
-
-export function useAuth() {
+export const useAuth = () => {
   const context = useContext(AuthContext);
   if (context === undefined) {
     throw new Error('useAuth must be used within an AuthProvider');
   }
   return context;
-}
+};
